@@ -1,85 +1,83 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Степень точки</title>
+<title>Степінь точки</title>
 <link rel="stylesheet" href="style.css">
 <script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']]}}</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
 </head>
 <body data-key="stepen-tochki">
-<a href="index.html">← Все темы</a>
-<h1>Степень точки</h1>
+<a href="index.html">← Усі теми</a>
+<h1>Степінь точки</h1>
 
 <div class="steps">
-  <button class="step" id="b1" onclick="openStep(1)">1. Теория</button>
-  <button class="step" id="b2" onclick="openStep(2)">2. Разбор</button>
-  <button class="step" id="b3" onclick="openStep(3)">3. Задачи</button>
+  <button class="step" id="b1" onclick="openStep(1)">1. Теорія</button>
+  <button class="step" id="b2" onclick="openStep(2)">2. Розбір</button>
+  <button class="step" id="b3" onclick="openStep(3)">3. Задачі</button>
 </div>
 
-<!-- ======== ЭТАП 1: ТЕОРИЯ ======== -->
+<!-- ======== ЕТАП 1: ТЕОРІЯ ======== -->
 <section class="page" id="s1">
-  <h2>Определение</h2>
+  <h2>Означення</h2>
   <div class="def">
-    Степенью точки $P$ относительно окружности $\omega$ с центром $O$ и радиусом $R$ называется число $$\operatorname{pow}(P)=PO^2-R^2.$$
+    Степенем точки $P$ відносно кола $\omega$ з центром $O$ і радіусом $R$ називається число $$\operatorname{pow}(P)=PO^2-R^2.$$
+  </div>
+  <div class="def">
+    Якщо пряма через $P$ перетинає коло в точках $A$ і $B$, то $$|\operatorname{pow}(P)|=PA\cdot PB.$$
+    Якщо $P$ поза колом, то $\operatorname{pow}(P)=PA\cdot PB$, а якщо всередині, то $\operatorname{pow}(P)=-PA\cdot PB$.
   </div>
 
-  <h2>Следствия</h2>
+  <h2>Наслідки</h2>
   <ul>
-    <li>Если $P$ вне окружности, степень положительна и равна $PT^2$, где $PT$ касательная.</li>
-    <li>Если $P$ на окружности, степень равна $0$.</li>
-    <li>Если $P$ внутри, степень отрицательна.</li>
+    <li>Якщо $P$ поза колом, степінь додатна й дорівнює $PT^2$, де $PT$ дотична.</li>
+    <li>Якщо $P$ на колі, степінь дорівнює $0$.</li>
+    <li>Якщо $P$ всередині, степінь від'ємна.</li>
   </ul>
 
-  <h2>Фан-факты</h2>
-  <ul>
-    <li>Твой факт 1.</li>
-    <li>Твой факт 2.</li>
-  </ul>
+  <!-- МАЛЮНОК: <img src="pow1.png" width="300"> -->
 
-  <!-- РИСУНОК: <img src="pow1.png" width="300"> -->
-
-  <button class="finish" onclick="finish(1)">Прочитал, дальше ✓</button>
+  <button class="finish" onclick="finish(1)">Прочитав, далі ✓</button>
 </section>
 
-<!-- ======== ЭТАП 2: РАЗБОР ЗАДАЧ ======== -->
+<!-- ======== ЕТАП 2: РОЗБІР ЗАДАЧ ======== -->
 <section class="page" id="s2">
   <h2>Задача 1</h2>
-  <p>Условие первой задачи.</p>
-  <!-- РИСУНОК: <img src="task1.png" width="300"> -->
+  <p>Умова першої задачі.</p>
+  <!-- МАЛЮНОК: <img src="task1.png" width="300"> -->
   <details>
-    <summary>Показать решение</summary>
-    <p>Решение первой задачи.</p>
+    <summary>Показати розв'язання</summary>
+    <p>Розв'язання першої задачі.</p>
   </details>
 
   <h2>Задача 2</h2>
-  <p>Условие второй задачи.</p>
+  <p>Умова другої задачі.</p>
   <details>
-    <summary>Показать решение</summary>
-    <p>Решение второй задачи.</p>
+    <summary>Показати розв'язання</summary>
+    <p>Розв'язання другої задачі.</p>
   </details>
 
-  <button class="finish" onclick="finish(2)">Разобрался, дальше ✓</button>
+  <button class="finish" onclick="finish(2)">Розібрався, далі ✓</button>
 </section>
 
-<!-- ======== ЭТАП 3: ЗАДАЧИ ДЛЯ САМОСТОЯТЕЛЬНОГО РЕШЕНИЯ ======== -->
+<!-- ======== ЕТАП 3: ЗАДАЧІ ДЛЯ САМОСТІЙНОГО РОЗВ'ЯЗАННЯ ======== -->
 <section class="page" id="s3">
-  <h2>Задачи</h2>
+  <h2>Задачі</h2>
   <ol>
-    <li>Условие задачи 1.</li>
-    <li>Условие задачи 2.</li>
-    <li>Условие задачи 3.</li>
-    <li>Условие задачи 4.</li>
-    <li>Условие задачи 5.</li>
-    <li>Условие задачи 6.</li>
-    <li>Условие задачи 7.</li>
-    <li>Условие задачи 8.</li>
-    <li>Условие задачи 9.</li>
-    <li>Условие задачи 10.</li>
+    <li>Умова задачі 1.</li>
+    <li>Умова задачі 2.</li>
+    <li>Умова задачі 3.</li>
+    <li>Умова задачі 4.</li>
+    <li>Умова задачі 5.</li>
+    <li>Умова задачі 6.</li>
+    <li>Умова задачі 7.</li>
+    <li>Умова задачі 8.</li>
+    <li>Умова задачі 9.</li>
+    <li>Умова задачі 10.</li>
   </ol>
 
-  <button class="finish" onclick="finish(3)">Тема пройдена ✓</button>
+  <button class="finish" onclick="finish(3)">Тему пройдено ✓</button>
   <div id="msg"></div>
 </section>
 
