@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Степень точки</title>
+<link rel="stylesheet" href="style.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']]}}</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
+</head>
+<body data-key="stepen-tochki">
+<a href="index.html">← Все темы</a>
+<h1>Степень точки</h1>
+
+<div class="steps">
+  <button class="step" id="b1" onclick="openStep(1)">1. Теория</button>
+  <button class="step" id="b2" onclick="openStep(2)">2. Разбор</button>
+  <button class="step" id="b3" onclick="openStep(3)">3. Задачи</button>
+</div>
+
+<!-- ======== ЭТАП 1: ТЕОРИЯ ======== -->
+<section class="page" id="s1">
+  <h2>Определение</h2>
+  <div class="def">
+    Степенью точки $P$ относительно окружности $\omega$ с центром $O$ и радиусом $R$ называется число $$\operatorname{pow}(P)=PO^2-R^2.$$
+  </div>
+
+  <h2>Следствия</h2>
+  <ul>
+    <li>Если $P$ вне окружности, степень положительна и равна $PT^2$, где $PT$ касательная.</li>
+    <li>Если $P$ на окружности, степень равна $0$.</li>
+    <li>Если $P$ внутри, степень отрицательна.</li>
+  </ul>
+
+  <h2>Фан-факты</h2>
+  <ul>
+    <li>Здесь пиши свои факты.</li>
+  </ul>
+
+  <!-- РИСУНОК: <img src="pow1.png" width="300"> -->
+
+  <button class="finish" onclick="finish(1)">Прочитал, дальше ✓</button>
+</section>
+
+<!-- ======== ЭТАП 2: РАЗБОР ЗАДАЧ ======== -->
+<section class="page" id="s2">
+  <h2>Задача 1</h2>
+  <p>Условие первой задачи.</p>
+  <!-- РИСУНОК: <img src="task1.png" width="300"> -->
+  <details>
+    <summary>Показать решение</summary>
+    <p>Решение первой задачи.</p>
+  </details>
+
+  <h2>Задача 2</h2>
+  <p>Условие второй задачи.</p>
+  <details>
+    <summary>Показать решение</summary>
+    <p>Решение второй задачи.</p>
+  </details>
+
+  <button class="finish" onclick="finish(2)">Разобрался, дальше ✓</button>
+</section>
+
+<!-- ======== ЭТАП 3: ЗАДАЧИ ДЛЯ САМОСТОЯТЕЛЬНОГО РЕШЕНИЯ ======== -->
+<section class="page" id="s3">
+  <h2>Задачи</h2>
+  <ol>
+    <li>Условие задачи 1.</li>
+    <li>Условие задачи 2.</li>
+    <li>Условие задачи 3.</li>
+  </ol>
+
+  <button class="finish" onclick="finish(3)">Тема пройдена ✓</button>
+  <div id="msg"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
