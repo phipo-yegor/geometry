@@ -25,7 +25,7 @@
       else if(i > done+1){ b.classList.add('locked'); b.textContent = '🔒 ' + names[i]; }
     }
     var m = document.getElementById('msg');
-    if(done === 3 && m){ m.textContent = '🎉 Тема пройдена!'; }
+    if(done === 3 && m){ m.textContent = '🎉 Тему пройдено!'; }
   }
 
   window.openStep = function(i){
